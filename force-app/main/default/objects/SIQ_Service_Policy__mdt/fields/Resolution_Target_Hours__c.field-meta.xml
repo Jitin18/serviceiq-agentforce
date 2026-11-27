@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resolution_Target_Hours__c</fullName>
+    <label>Resolution Target Hours</label>
+    <description>Resolution SLA in calendar hours.</description>
+    <inlineHelpText>Resolution SLA in calendar hours.</inlineHelpText>
+    <precision>6</precision>
+    <scale>0</scale>
+    <type>Number</type>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+</CustomField>

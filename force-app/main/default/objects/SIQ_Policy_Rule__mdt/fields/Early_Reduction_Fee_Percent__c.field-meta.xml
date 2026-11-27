@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Early_Reduction_Fee_Percent__c</fullName>
+    <label>Early Reduction Fee Percent</label>
+    <description>Percent of remaining-term charges for the removed licenses.</description>
+    <inlineHelpText>Percent of remaining-term charges for the removed licenses.</inlineHelpText>
+    <precision>5</precision>
+    <scale>2</scale>
+    <type>Number</type>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Escalation_Min_Open_Days__c</fullName>
+    <label>Escalation Min Open Days</label>
+    <description>Customer-requested escalation is allowed once the case has been open at least this many days.</description>
+    <inlineHelpText>Customer-requested escalation is allowed once the case has been open at least this many days.</inlineHelpText>
+    <precision>4</precision>
+    <scale>0</scale>
+    <type>Number</type>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+</CustomField>

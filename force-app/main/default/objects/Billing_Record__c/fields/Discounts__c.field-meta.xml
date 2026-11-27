@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Discounts__c</fullName>
+    <label>Discounts</label>
+    <description>Discounts applied (positive number, subtracted from the total).</description>
+    <inlineHelpText>Discounts applied (positive number, subtracted from the total).</inlineHelpText>
+    <precision>18</precision>
+    <scale>2</scale>
+    <type>Currency</type>
+    <trackTrending>false</trackTrending>
+</CustomField>

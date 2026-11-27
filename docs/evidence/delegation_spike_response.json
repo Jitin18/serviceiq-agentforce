@@ -1,0 +1,21 @@
+{
+  "status": 0,
+  "result": {
+    "messages": [
+      {
+        "type": "Inform",
+        "id": "0bfa1f79-32a5-4bc5-9a2d-bee9993a253b",
+        "metrics": {},
+        "feedbackId": "01a1d6bf-6fc0-7747-b9f9-52e47fcd2079",
+        "planId": "01a1d6bf-6fc0-7747-b9f9-52e47fcd2079",
+        "isContentSafe": true,
+        "message": "Your bill went up because two licenses were added (code BILL-FACT-7731). If you want more details about these licenses or need help with anything else, let me know.\n\nYour complaint is currently being worked on and has been assigned to the billing team. Is there anything else you would like to know about your case or your bill?",
+        "result": [],
+        "citedReferences": []
+      }
+    ],
+    "agentApiName": "SIQ_Delegation_Spike",
+    "sessionId": "01a1d6bf-5fe0-778c-9e9a-c09d943e86c6"
+  },
+  "warnings": []
+}

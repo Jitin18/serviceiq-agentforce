@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Amount__c</fullName>
+    <label>Total Amount</label>
+    <description>Base + additional licenses - discounts + taxes. Calculated by the platform, never by the AI.</description>
+    <inlineHelpText>Base + additional licenses - discounts + taxes. Calculated by the platform, never by the AI.</inlineHelpText>
+    <formula>Base_Subscription_Amount__c + Additional_License_Charges__c - Discounts__c + Taxes__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <precision>18</precision>
+    <scale>2</scale>
+    <type>Currency</type>
+</CustomField>

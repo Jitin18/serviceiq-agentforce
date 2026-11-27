@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Escalated_On__c</fullName>
+    <label>Escalated On</label>
+    <description>When the case was escalated (set by the SIQ Escalate Case flow).</description>
+    <inlineHelpText>When the case was escalated (set by the SIQ Escalate Case flow).</inlineHelpText>
+    <type>DateTime</type>
+    <trackTrending>false</trackTrending>
+</CustomField>

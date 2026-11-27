@@ -1,0 +1,11 @@
+account_number,name,segment,status,billing_city,billing_country,description
+NC-10482,Morgan Creative Studio,Mid-Market,Active,Portland,USA,PRIMARY DEMO CUSTOMER (fictional). Bill rose $350 -> $500 after 2 licenses were added; open billing dispute eligible for escalation.
+NC-20991,Lee & Partners Architecture,SMB,Active,Austin,USA,OTHER CUSTOMER (fictional). Used to test that one customer cannot see or change another customer's records.
+NC-30517,Okafor Logistics,Mid-Market,Active,Atlanta,USA,Fictional. Licenses added 45 days ago: removal now incurs the early-reduction fee.
+NC-41206,Natarajan Health Partners,Enterprise,Active,Boston,USA,Fictional. Negotiated custom contract terms: license-removal policy is ambiguous and needs human review.
+NC-52240,Brennan Legal Group,Mid-Market,Active,Chicago,USA,Fictional. Licenses activated under the superseded policy CP-3 v1.0 (outdated-policy scenario).
+NC-63318,Silva Hospitality,Enterprise,Active,Miami,USA,Fictional. Case already escalated (duplicate-escalation scenario).
+NC-74405,Patel Outdoor Co,SMB,Active,Denver,USA,Fictional. New customer with a single invoice (missing-history scenario).
+NC-85126,Quarry Lane Software,Mid-Market,Active,Seattle,USA,Fictional. Recent billing case not yet eligible for escalation.
+NC-96037,Tidewater Dental,SMB,Active,Charleston,USA,Fictional. High-priority case past its SLA.
+NC-10759,Juniper Peak Media,Mid-Market,Active,San Diego,USA,Fictional. Bill rose after a plan upgrade (base-price variance scenario).

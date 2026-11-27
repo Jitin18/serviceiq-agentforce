@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Status__c</fullName>
+    <label>Account Status</label>
+    <description>Lifecycle status of the customer account at Northstar Connect.</description>
+    <inlineHelpText>Lifecycle status of the customer account at Northstar Connect.</inlineHelpText>
+    <type>Picklist</type>
+    <trackTrending>false</trackTrending>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Active</fullName><default>false</default><label>Active</label></value>
+            <value><fullName>Suspended</fullName><default>false</default><label>Suspended</label></value>
+            <value><fullName>Closed</fullName><default>false</default><label>Closed</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

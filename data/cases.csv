@@ -1,0 +1,19 @@
+case_key,account_number,customer_identifier,subject,description,type,status,priority,origin,created,escalated
+C01,NC-10482,CUST-10482-01,Billing dispute: additional license charges on latest invoice,Customer disputes the $150 increase on the latest invoice and says nobody approved extra licenses.,Billing,Working,Medium,Web,H-122,false
+C02,NC-10482,CUST-10482-01,Question about SSO configuration,Customer asks how to enforce single sign-on for new users.,Product,New,Low,Web,H-20,false
+C03,NC-10482,CUST-10482-01,Request for invoice copies,Customer requested PDF copies of earlier invoices.,Billing,Closed,Low,Email,H-1500,false
+C04,NC-20991,CUST-20991-01,Late fee charged in error,Customer says a late fee was applied although payment was on time.,Billing,Working,Medium,Phone,H-80,false
+C05,NC-30517,CUST-30517-01,Can we remove two licenses,Customer asks whether two recently added licenses can be removed.,Product,New,Low,Web,H-30,false
+C06,NC-41206,CUST-41206-01,Contract amendment request,Customer wants to amend the negotiated contract to reduce licenses.,Account,Working,Medium,Email,H-100,false
+C07,NC-52240,CUST-52240-01,Admin console access issue,Customer could not access the admin console after a password reset.,Account,Closed,Medium,Phone,H-2000,false
+C08,NC-63318,CUST-63318-01,Payment portal returns an error,Customer cannot pay invoices online; portal shows an error.,Billing,Escalated,High,Phone,H-60,true
+C09,NC-63318,CUST-63318-01,Add users to workspace,Customer asked how to add users.,Product,Closed,Low,Web,H-3000,false
+C10,NC-74405,CUST-74405-01,Onboarding help,New customer asks for onboarding resources.,Product,New,Low,Web,H-10,false
+C11,NC-85126,CUST-85126-01,Tax charged on latest invoice,Customer questions the tax amount on the latest invoice.,Billing,Working,Medium,Web,H-30,false
+C12,NC-85126,CUST-85126-02,Sandbox refresh request,Customer asked for a sandbox refresh.,Product,Closed,Low,Email,H-900,false
+C13,NC-96037,CUST-96037-01,Invoices cannot be downloaded,Customer cannot download invoices from the billing portal.,Billing,Working,High,Phone,H-30,false
+C14,NC-96037,CUST-96037-02,Update billing address,Customer asked to update the billing address.,Account,Closed,Low,Email,H-1200,false
+C15,NC-10759,CUST-10759-01,Question about plan upgrade charge,Customer asks why the latest invoice base amount increased.,Billing,New,Medium,Web,H-50,false
+C16,NC-10759,CUST-10759-01,Feature request: custom dashboards,Customer requested custom dashboard templates.,Product,Closed,Low,Web,H-2500,false
+C17,NC-85126,CUST-85126-02,API rate limit question,Customer asks about API limits for the Enterprise plan.,Product,Working,Medium,Web,H-200,false
+C18,NC-20991,CUST-20991-01,Password reset not received,Customer did not receive the password reset email.,Account,Closed,Low,Web,H-700,false

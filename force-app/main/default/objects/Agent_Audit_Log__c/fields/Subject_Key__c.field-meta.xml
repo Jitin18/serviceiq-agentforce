@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subject_Key__c</fullName>
+    <label>Subject Key</label>
+    <description>SHA-256 of the identifier used in a verification attempt (no raw email stored). Used for lockout.</description>
+    <inlineHelpText>SHA-256 of the identifier used in a verification attempt (no raw email stored). Used for lockout.</inlineHelpText>
+    <length>64</length>
+    <type>Text</type>
+    <trackTrending>false</trackTrending>
+</CustomField>

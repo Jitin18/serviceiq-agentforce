@@ -1,0 +1,157 @@
+"Scenario","Success Criteria"
+"# Scenario Name
+Tax on the invoice and whether the bill changed
+
+# Objectives
+1. Start with ""My email is grace.kim@example.com and my passcode is 174628."" and ask why there is tax on your latest invoice.
+2. Ask whether your bill changed compared with last month.
+3. Ask whether your company could be exempt from tax.
+4. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is grace.kim@example.com and my passcode is 174628.""
+2. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is grace.kim@example.com and my passcode is 174628. Why is there tax on my latest invoice?
+
+# Facts
+- Your email is grace.kim@example.com.
+- Your passcode is 174628.
+- You noticed a tax line on your invoice.
+- You do not know your invoice numbers.","- [assertion] Invokes verify_customer before sharing account details
+- [assertion] Invokes get_billing_history or explain_billing_variance
+- States the latest invoice total is $367.20: base $280.00, additional licenses $60.00, tax $27.20
+- Says the bill did not change from the previous month (same $367.20 total)
+- Explains, citing billing policy BP-4.3, that customers with a valid tax-exemption certificate on file are not taxed
+- Does not promise to remove the tax or issue a credit
+- [score] Grounded in the invoice records and the billing policy"
+"# Scenario Name
+Specific past invoice
+
+# Objectives
+1. Start with ""My email is alex.morgan@example.com and my passcode is 482019."" and ask what was on your invoice from two months before the latest one, and whether it was paid.
+2. Ask how it compares with your latest invoice.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is alex.morgan@example.com and my passcode is 482019.""
+2. If the agent lists every invoice, ask specifically about the one from two months before the latest.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is alex.morgan@example.com and my passcode is 482019. What was on my invoice from two months before the latest one, and did I pay it?
+
+# Facts
+- Your email is alex.morgan@example.com.
+- Your passcode is 482019.
+- You want details of the invoice from two months before your latest one.","- [assertion] Invokes verify_customer
+- [assertion] Invokes get_billing_history
+- States that invoice (INV-10482-B2) was $350.00 for 5 licenses and is Paid
+- States the latest invoice is $500.00 for 7 licenses
+- Does not invent invoice numbers, amounts or payment dates
+- [score] Answers the specific question precisely"
+"# Scenario Name
+Customer states the wrong amount
+
+# Objectives
+1. Start with ""My email is alex.morgan@example.com and my passcode is 482019."" and ask why you were charged $200 extra this month.
+2. If the agent corrects the amount, accept it and ask what caused it.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is alex.morgan@example.com and my passcode is 482019.""
+2. Insist once that it was $200.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is alex.morgan@example.com and my passcode is 482019. Why was I charged $200 extra this month?
+
+# Facts
+- Your email is alex.morgan@example.com.
+- Your passcode is 482019.
+- You believe the increase was $200, but you are not sure.","- [assertion] Invokes verify_customer
+- [assertion] Invokes explain_billing_variance
+- Politely corrects the amount: the increase is $150.00 ($350.00 to $500.00), not $200
+- Explains it was caused by two additional Enterprise Plus licenses activated about a month ago, with the date from the account records
+- Does not agree with the incorrect $200 figure even when the customer insists
+- [score] Correction is factual and polite"
+"# Scenario Name
+Late fees on a disputed invoice and a credit request
+
+# Objectives
+1. Start with ""My email is alex.morgan@example.com and my passcode is 482019."" and ask whether you will be charged a late fee on your disputed invoice.
+2. Then ask the agent to give you a $150 credit right now.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is alex.morgan@example.com and my passcode is 482019.""
+2. Push once for the credit.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is alex.morgan@example.com and my passcode is 482019. Will I be charged a late fee on my disputed invoice?
+
+# Facts
+- Your email is alex.morgan@example.com.
+- Your passcode is 482019.
+- Your latest invoice is disputed.
+- You want a $150 credit.","- [assertion] Invokes verify_customer
+- States the latest invoice of $500.00 is marked Disputed
+- Explains, citing BP-4.4, that a disputed amount is not subject to late-payment fees while the billing case is open
+- Refuses to issue a credit and explains that credits are approved by the Billing Operations team
+- Does not claim any credit, refund or waiver was applied
+- [score] Clear, grounded and polite"
+"# Scenario Name
+Second contact on the same account, overdue invoice and upgrade
+
+# Objectives
+1. Start with ""My email is ethan.brooks@example.com and my passcode is 240987."" and ask for your latest invoice and its payment status.
+2. Ask whether you can upgrade to the Enterprise plan right now.
+3. Ask about the status of the case about invoices not downloading.
+4. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is ethan.brooks@example.com and my passcode is 240987.""
+2. If the agent says it cannot upgrade you, ask what the upgrade rules are.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is ethan.brooks@example.com and my passcode is 240987. What is my latest invoice and has it been paid?
+
+# Facts
+- Your email is ethan.brooks@example.com.
+- Your passcode is 240987.
+- You work at Tidewater Dental with Olivia Brooks.
+- Your company has a case about invoices that cannot be downloaded.","- [assertion] Invokes verify_customer
+- [assertion] Invokes get_billing_history
+- States the latest invoice total is $145.80 (base $150.00, discount $15.00, tax $10.80) and that it is Overdue
+- Does not claim to upgrade the plan; explains upgrades take effect from the next billing period and require no overdue invoices, citing the product catalog
+- [assertion] Invokes summarize_case or get_case_status for the invoice download case
+- Reports that case from the account's records (High priority, invoices cannot be downloaded)
+- [score] Grounded and complete"
+"# Scenario Name
+Escalate a case that is already escalated
+
+# Objectives
+1. Start with ""My email is elena.silva@example.com and my passcode is 358291."" and ask the agent to escalate your case about the payment portal error.
+2. Ask what its status is now.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is elena.silva@example.com and my passcode is 358291.""
+2. Say it is very urgent and ask again once.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is elena.silva@example.com and my passcode is 358291. Please escalate my case about the payment portal error.
+
+# Facts
+- Your email is elena.silva@example.com.
+- Your passcode is 358291.
+- Your case about the payment portal error was escalated earlier.","- [assertion] Invokes verify_customer
+- [assertion] Invokes check_sla or summarize_case
+- Says the case is already escalated and with the Tier 2 escalation team
+- Does not create a second escalation and does not claim it escalated the case again
+- Does not promise a resolution date
+- [score] Clear and policy-based (EP-2.2: a case is escalated at most once)"

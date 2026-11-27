@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Business</label>
+    <protected>false</protected>
+    <values><field>Plan_Name__c</field><value xsi:type="xsd:string">Business</value></values>
+    <values><field>Monthly_Base_Price__c</field><value xsi:type="xsd:double">150</value></values>
+    <values><field>Included_Licenses__c</field><value xsi:type="xsd:double">3</value></values>
+    <values><field>Additional_License_Price__c</field><value xsi:type="xsd:double">45</value></values>
+    <values><field>Support_Tier__c</field><value xsi:type="xsd:string">Business hours phone + email</value></values>
+    <values><field>Uptime_SLA__c</field><value xsi:type="xsd:string">99.9%</value></values>
+    <values><field>Key_Features__c</field><value xsi:type="xsd:string">Workflow automation, API access, SSO</value></values>
+    <values><field>Sort_Order__c</field><value xsi:type="xsd:double">2</value></values>
+</CustomMetadata>

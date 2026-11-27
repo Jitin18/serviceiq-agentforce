@@ -1,0 +1,11 @@
+subscription_number,account_number,plan,licenses,monthly_price,contract_start,contract_end,status,custom_terms
+SUB-10482-01,NC-10482,Enterprise Plus,7,500,T-300,T+65,Active,false
+SUB-20991-01,NC-20991,Business,4,195,T-200,T+165,Active,false
+SUB-30517-01,NC-30517,Business,5,240,T-250,T+300,Active,false
+SUB-41206-01,NC-41206,Enterprise,12,630,T-400,T+330,Active,true
+SUB-52240-01,NC-52240,Enterprise,8,460,T-300,T+65,Active,false
+SUB-63318-01,NC-63318,Enterprise Plus,10,725,T-500,T+230,Active,false
+SUB-74405-01,NC-74405,Starter,2,49,T-14,T+351,Active,false
+SUB-85126-01,NC-85126,Enterprise,6,340,T-180,T+185,Active,false
+SUB-96037-01,NC-96037,Business,3,135,T-330,T+35,Active,false
+SUB-10759-01,NC-10759,Enterprise Plus,5,350,T-270,T+95,Active,false

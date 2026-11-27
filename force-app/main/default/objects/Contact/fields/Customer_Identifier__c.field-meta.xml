@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Identifier__c</fullName>
+    <label>Customer Identifier</label>
+    <description>Stable enterprise customer identifier (would map to the Snowflake customer key).</description>
+    <inlineHelpText>Stable enterprise customer identifier (would map to the Snowflake customer key).</inlineHelpText>
+    <length>40</length>
+    <type>Text</type>
+    <unique>true</unique>
+    <caseSensitive>false</caseSensitive>
+    <externalId>true</externalId>
+    <trackTrending>false</trackTrending>
+</CustomField>

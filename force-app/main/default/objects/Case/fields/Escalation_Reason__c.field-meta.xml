@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Escalation_Reason__c</fullName>
+    <label>Escalation Reason</label>
+    <description>Short reason recorded at escalation.</description>
+    <inlineHelpText>Short reason recorded at escalation.</inlineHelpText>
+    <length>255</length>
+    <type>Text</type>
+    <trackTrending>false</trackTrending>
+</CustomField>

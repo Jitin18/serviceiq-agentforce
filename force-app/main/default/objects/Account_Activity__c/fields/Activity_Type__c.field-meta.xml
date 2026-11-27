@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Type__c</fullName>
+    <label>Activity Type</label>
+    <type>Picklist</type>
+    <trackTrending>false</trackTrending>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>License Added</fullName><default>false</default><label>License Added</label></value>
+            <value><fullName>License Removed</fullName><default>false</default><label>License Removed</label></value>
+            <value><fullName>Plan Changed</fullName><default>false</default><label>Plan Changed</label></value>
+            <value><fullName>Price Change</fullName><default>false</default><label>Price Change</label></value>
+            <value><fullName>Discount Applied</fullName><default>false</default><label>Discount Applied</label></value>
+            <value><fullName>Payment Received</fullName><default>false</default><label>Payment Received</label></value>
+            <value><fullName>Contract Renewed</fullName><default>false</default><label>Contract Renewed</label></value>
+            <value><fullName>Admin Login</fullName><default>false</default><label>Admin Login</label></value>
+            <value><fullName>Support Contact</fullName><default>false</default><label>Support Contact</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

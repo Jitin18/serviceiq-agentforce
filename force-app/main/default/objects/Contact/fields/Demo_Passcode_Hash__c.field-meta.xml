@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Demo_Passcode_Hash__c</fullName>
+    <label>Demo Passcode Hash</label>
+    <description>DEMO ONLY: SHA-256 hash of a fictional verification passcode used to simulate customer authentication in Agent Preview. Production uses the authenticated Messaging session.</description>
+    <inlineHelpText>DEMO ONLY: SHA-256 hash of a fictional verification passcode used to simulate customer authentication in Agent Preview. Production uses the authenticated Messaging session.</inlineHelpText>
+    <length>64</length>
+    <type>Text</type>
+    <trackTrending>false</trackTrending>
+</CustomField>

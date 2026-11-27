@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Priority__c</fullName>
+    <label>Case Priority</label>
+    <description>Case priority this rule applies to (High, Medium, Low).</description>
+    <inlineHelpText>Case priority this rule applies to (High, Medium, Low).</inlineHelpText>
+    <length>20</length>
+    <type>Text</type>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+</CustomField>

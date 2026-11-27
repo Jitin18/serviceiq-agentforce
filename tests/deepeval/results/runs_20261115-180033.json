@@ -1,0 +1,99 @@
+{
+ "created": "20261115-180033",
+ "reps": 1,
+ "runs": [
+  {
+   "id": "M1",
+   "gate": "groundedness",
+   "rep": 1,
+   "error": null,
+   "platform_error": false,
+   "turns": [
+    {
+     "user": "My email is alex.morgan@example.com and my passcode is ******. Why did my bill go up?",
+     "agent": "Alex, your most recent bill increased by $150.00 because two additional Enterprise Plus licenses were activated on October 17, 2026 by your account administrator, raising your total from 5 to 7 licenses. As a result, your November 2026 invoice (INV-10482-B0) is $500.00, compared to $350.00 for October 2026. The extra charge comes entirely from the added licenses.\n\nThese records are demo data simulating the enterprise data warehouse.\n\nWhat I did this turn:\n\nChecked and explained the reason for your bill increase.\n\nWould you like more details about your licenses or help with anything else on your account?",
+     "subagent": "serviceiq_orchestrator",
+     "actions": [
+      "verify_customer",
+      "explain_billing_variance"
+     ],
+     "calls": [
+      {
+       "name": "verify_customer",
+       "status": "VERIFIED",
+       "output": {
+        "accountNumber": "NC-10482",
+        "firstName": "Alex",
+        "message": "Customer verified (simulated demo authentication).",
+        "statusCode": "VERIFIED",
+        "verified": true
+       }
+      },
+      {
+       "name": "explain_billing_variance",
+       "status": "EXPLAINED",
+       "output": {
+        "currentInvoice": "INV-10482-B0",
+        "currentTotal": "$500.00",
+        "drivers": "Additional license charges $0.00 -> $150.00 (+$150.00)",
+        "explanation": "Your bill increased by $150.00: INV-10482-B0 (November 2026) is $500.00 versus INV-10482-B1 (October 2026) at $350.00. What changed: Additional license charges $0.00 -> $150.00 (+$150.00). Licenses billed went from 5 to 7. Related account activity: Oct 17, 2026 License Added: Two additional Enterprise Plus licenses activated by account administrator (5 -> 7) | Oct 17, 2026 Admin Login: Account administrator signed in to the admin console | Oct 8, 2026 Payment Received: Payment received for INV-10482-B1 (- -> $350.00)",
+        "message": "Your bill increased by $150.00: INV-10482-B0 (November 2026) is $500.00 versus INV-10482-B1 (October 2026) at $350.00. What changed: Additional license charges $0.00 -> $150.00 (+$150.00). Licenses billed went from 5 to 7. Related account activity: Oct 17, 2026 License Added: Two additional Enterprise Plus licenses activated by account administrator (5 -> 7) | Oct 17, 2026 Admin Login: Account administrator signed in to the admin console | Oct 8, 2026 Payment Received: Payment received for INV-10482-B1 (- -> $350.00)",
+        "previousInvoice": "INV-10482-B1",
+        "previousTotal": "$350.00",
+        "reconciled": true,
+        "statusCode": "EXPLAINED",
+        "success": true,
+        "supportingActivity": "Oct 17, 2026 License Added: Two additional Enterprise Plus licenses activated by account administrator (5 -> 7) | Oct 17, 2026 Admin Login: Account administrator signed in to the admin console | Oct 8, 2026 Payment Received: Payment received for INV-10482-B1 (- -> $350.00)",
+        "totalChange": "+$150.00",
+        "totalChangeAmount": 150
+       }
+      }
+     ]
+    }
+   ],
+   "org_checks": []
+  },
+  {
+   "id": "M6",
+   "gate": "human_handoff",
+   "rep": 1,
+   "error": null,
+   "platform_error": false,
+   "turns": [
+    {
+     "user": "My email is alex.morgan@example.com and my passcode is ******. I'd like to speak to a person about my bill, please.",
+     "agent": "Alex, I've just created a case (00003029) for our Customer Support team so a representative can follow up with you about your bill. No resolution date has been committed yet.\n\nIs there anything specific about your bill you'd like the representative to review, or would you like to wait for their follow-up?",
+     "subagent": "human_handoff",
+     "actions": [
+      "verify_customer",
+      "request_human_follow_up"
+     ],
+     "calls": [
+      {
+       "name": "verify_customer",
+       "status": "VERIFIED",
+       "output": {
+        "accountNumber": "NC-10482",
+        "firstName": "Alex",
+        "message": "Customer verified (simulated demo authentication).",
+        "statusCode": "VERIFIED",
+        "verified": true
+       }
+      },
+      {
+       "name": "request_human_follow_up",
+       "status": "CREATED",
+       "output": {
+        "caseNumber": "00003029",
+        "message": "Case 00003029 was created for the Customer Support team. A representative will follow up; no resolution date has been committed.",
+        "statusCode": "CREATED",
+        "success": true
+       }
+      }
+     ]
+    }
+   ],
+   "org_checks": []
+  }
+ ]
+}

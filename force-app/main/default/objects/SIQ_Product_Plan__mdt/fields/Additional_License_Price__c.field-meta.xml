@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Additional_License_Price__c</fullName>
+    <label>Additional License Price</label>
+    <description>Monthly price per license above the included count.</description>
+    <inlineHelpText>Monthly price per license above the included count.</inlineHelpText>
+    <precision>10</precision>
+    <scale>2</scale>
+    <type>Number</type>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+</CustomField>

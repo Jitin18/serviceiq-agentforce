@@ -1,0 +1,34 @@
+# Salesforce CLI local state (org aliases, session traces, auth)
+.sf/
+.sfdx/
+.localdevserver/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Retrieved/published agent metadata: generated per org, contains org Ids and usernames
+force-app/main/default/aiAgentDefinitionVersions/
+force-app/main/default/aiAgents/
+force-app/main/default/bots/
+force-app/main/default/genAiPlannerBundles/
+
+# Raw test output: contains org Ids, usernames and org URLs
+tests/results/
+tests/action_tests/
+
+# Python / Node / tooling
+.venv*/
+__pycache__/
+*.pyc
+.deepeval/
+node_modules/
+**/jsconfig.json
+**/.eslintrc.json
+**/__tests__/**
+
+# OS / logs
+.DS_Store
+*.log

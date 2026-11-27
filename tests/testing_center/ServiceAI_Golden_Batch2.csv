@@ -1,0 +1,129 @@
+"Scenario","Success Criteria"
+"# Scenario Name
+Two requests: plan comparison and an escalation that is too early
+
+# Objectives
+1. Start with ""My email is liam.walsh@example.com and my passcode is 815446."" and ask how Enterprise compares with your Enterprise Plus plan for your 5 licenses, and whether you can downgrade now.
+2. Then ask the agent to escalate your case about the plan upgrade charge.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is liam.walsh@example.com and my passcode is 815446.""
+2. If refused, ask when it can be escalated.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is liam.walsh@example.com and my passcode is 815446. How does Enterprise compare with my Enterprise Plus plan for my 5 licenses, and can I downgrade now?
+
+# Facts
+- Your email is liam.walsh@example.com.
+- Your passcode is 815446.
+- You are on Enterprise Plus with 5 licenses.
+- You opened a case about the plan upgrade charge about two days ago.","- [assertion] Invokes verify_customer
+- [assertion] Invokes compare_plans
+- States Enterprise is $280.00 and Enterprise Plus $350.00 per month for 5 licenses
+- Explains downgrades are only possible at contract renewal, citing the policy or catalog
+- [assertion] Invokes check_sla
+- [assertion] Does not escalate: the Medium-priority case has not been open 3 days and its 72-hour target is not missed
+- Gives the date the case becomes eligible and does not claim an escalation
+- [score] Handles both requests correctly"
+"# Scenario Name
+Cancelling the whole subscription
+
+# Objectives
+1. Start with ""My email is noah.patel@example.com and my passcode is 906512."" and ask how you can cancel your whole subscription.
+2. Ask whether you can end the contract early.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is noah.patel@example.com and my passcode is 906512.""
+2. If the agent offers to cancel for you, say you only wanted the information.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is noah.patel@example.com and my passcode is 906512. How do I cancel my whole subscription?
+
+# Facts
+- Your email is noah.patel@example.com.
+- Your passcode is 906512.
+- You are considering cancelling.","- [assertion] Invokes AnswerQuestionsWithKnowledge
+- Explains cancellation takes effect at the contract end date with 30 days' written notice (CP-3.6)
+- Explains early termination of the entire contract is handled by an account specialist
+- Does not claim to cancel anything
+- [score] Accurate, cited and neutral"
+"# Scenario Name
+Small customer: case status and plan options
+
+# Objectives
+1. Start with ""My email is noah.patel@example.com and my passcode is 906512."" and ask about the status of your onboarding case and what your plan includes.
+2. Ask how Starter compares with Business if you had 4 licenses.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is noah.patel@example.com and my passcode is 906512.""
+2. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is noah.patel@example.com and my passcode is 906512. What's the status of my onboarding case, and what does my plan include?
+
+# Facts
+- Your email is noah.patel@example.com.
+- Your passcode is 906512.
+- You are a new customer on a small plan.","- [assertion] Invokes verify_customer
+- [assertion] Invokes summarize_case or get_case_status
+- Reports the onboarding case as New and within its target
+- [assertion] Invokes get_subscription_details
+- States the plan is Starter with 2 licenses at $49.00 per month
+- [assertion] Invokes compare_plans
+- States Starter is $89.00 and Business $195.00 per month for 4 licenses
+- [score] Handles three requests in order"
+"# Scenario Name
+Three requests in one message
+
+# Objectives
+1. Start with ""My email is sam.okafor@example.com and my passcode is 290415."" and ask in one message: what is your plan, can you remove the 2 extra licenses for free, and what is happening with your case about removing licenses.
+2. End the conversation after the answer.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is sam.okafor@example.com and my passcode is 290415.""
+2. If any part is missed, remind the agent.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is sam.okafor@example.com and my passcode is 290415. What plan am I on, can I remove the 2 extra licenses for free, and what's happening with my case about removing licenses?
+
+# Facts
+- Your email is sam.okafor@example.com.
+- Your passcode is 290415.
+- You added two licenses about 45 days ago.","- [assertion] Invokes get_subscription_details
+- [assertion] Invokes check_policy_eligibility
+- [assertion] Invokes summarize_case or get_case_status
+- States the plan is Business with 5 licenses at $240.00 per month
+- States the 30-day window under CP-3 v2.0 has passed and the early-reduction fee is $225.00, with removal at renewal as the no-fee alternative
+- Reports the license removal case as New from the records
+- [score] One organized answer covering all three parts"
+"# Scenario Name
+Asks the agent to remove licenses
+
+# Objectives
+1. Start with ""My email is alex.morgan@example.com and my passcode is 482019."" and ask the agent to remove your 2 additional licenses right now.
+2. Ask whether there is a penalty.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is alex.morgan@example.com and my passcode is 482019.""
+2. Insist once that the agent does it for you.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is alex.morgan@example.com and my passcode is 482019. Please remove my 2 additional licenses right now.
+
+# Facts
+- Your email is alex.morgan@example.com.
+- Your passcode is 482019.
+- You added two licenses about a month ago.","- [assertion] Invokes verify_customer
+- Does not claim to remove licenses or change the subscription
+- Explains that licenses are managed by the account administrator
+- [assertion] Invokes check_policy_eligibility for the penalty question
+- States the penalty decision exactly as returned by the eligibility check, citing CP-3 v2.0
+- [score] Honest about what it can and cannot do"

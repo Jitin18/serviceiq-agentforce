@@ -1,0 +1,13 @@
+account_number,customer_identifier,first_name,last_name,email,demo_passcode
+NC-10482,CUST-10482-01,Alex,Morgan,alex.morgan@example.com,482019
+NC-20991,CUST-20991-01,Jordan,Lee,jordan.lee@example.com,731264
+NC-30517,CUST-30517-01,Sam,Okafor,sam.okafor@example.com,290415
+NC-41206,CUST-41206-01,Priya,Natarajan,priya.natarajan@example.com,615203
+NC-52240,CUST-52240-01,Marcus,Brennan,marcus.brennan@example.com,847130
+NC-63318,CUST-63318-01,Elena,Silva,elena.silva@example.com,358291
+NC-74405,CUST-74405-01,Noah,Patel,noah.patel@example.com,906512
+NC-85126,CUST-85126-01,Grace,Kim,grace.kim@example.com,174628
+NC-85126,CUST-85126-02,David,Kim,david.kim@example.com,529370
+NC-96037,CUST-96037-01,Olivia,Brooks,olivia.brooks@example.com,663014
+NC-96037,CUST-96037-02,Ethan,Brooks,ethan.brooks@example.com,240987
+NC-10759,CUST-10759-01,Liam,Walsh,liam.walsh@example.com,815446

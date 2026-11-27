@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subscription__c</fullName>
+    <label>Subscription</label>
+    <description>Subscription this invoice bills.</description>
+    <inlineHelpText>Subscription this invoice bills.</inlineHelpText>
+    <referenceTo>Subscription__c</referenceTo>
+    <relationshipName>Billing_Records</relationshipName>
+    <relationshipLabel>Billing Records</relationshipLabel>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <type>Lookup</type>
+    <trackTrending>false</trackTrending>
+</CustomField>

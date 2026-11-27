@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>License Reduction v2</label>
+    <protected>false</protected>
+    <values><field>Rule_Type__c</field><value xsi:type="xsd:string">LICENSE_REDUCTION</value></values>
+    <values><field>Policy_Code__c</field><value xsi:type="xsd:string">CP-3</value></values>
+    <values><field>Version__c</field><value xsi:type="xsd:string">2.0</value></values>
+    <values><field>Effective_From__c</field><value xsi:type="xsd:date">2026-07-01</value></values>
+    <values><field>Effective_To__c</field><value xsi:nil="true"/></values>
+    <values><field>Penalty_Free_Window_Days__c</field><value xsi:type="xsd:double">30</value></values>
+    <values><field>Early_Reduction_Fee_Percent__c</field><value xsi:type="xsd:double">25</value></values>
+    <values><field>Document_Title__c</field><value xsi:type="xsd:string">Cancellation and License Reduction Policy v2.0</value></values>
+</CustomMetadata>

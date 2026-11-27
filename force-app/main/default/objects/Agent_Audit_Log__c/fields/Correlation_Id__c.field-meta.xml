@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Correlation_Id__c</fullName>
+    <label>Correlation Id</label>
+    <description>Unique id per action invocation, for tracing across systems.</description>
+    <inlineHelpText>Unique id per action invocation, for tracing across systems.</inlineHelpText>
+    <length>40</length>
+    <type>Text</type>
+    <externalId>true</externalId>
+    <trackTrending>false</trackTrending>
+</CustomField>

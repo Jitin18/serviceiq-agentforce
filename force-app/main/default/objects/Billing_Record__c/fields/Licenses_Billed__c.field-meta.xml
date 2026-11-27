@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Licenses_Billed__c</fullName>
+    <label>Licenses Billed</label>
+    <description>Total licenses billed in this period.</description>
+    <inlineHelpText>Total licenses billed in this period.</inlineHelpText>
+    <precision>6</precision>
+    <scale>0</scale>
+    <type>Number</type>
+    <trackTrending>false</trackTrending>
+</CustomField>

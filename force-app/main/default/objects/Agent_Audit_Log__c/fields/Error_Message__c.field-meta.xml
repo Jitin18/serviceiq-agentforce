@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Error_Message__c</fullName>
+    <label>Error Message</label>
+    <description>Technical error (never shown to customers).</description>
+    <inlineHelpText>Technical error (never shown to customers).</inlineHelpText>
+    <length>255</length>
+    <type>Text</type>
+    <trackTrending>false</trackTrending>
+</CustomField>

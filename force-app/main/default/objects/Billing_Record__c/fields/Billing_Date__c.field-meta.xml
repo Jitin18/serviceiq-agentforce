@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billing_Date__c</fullName>
+    <label>Billing Date</label>
+    <description>Invoice issue date.</description>
+    <inlineHelpText>Invoice issue date.</inlineHelpText>
+    <type>Date</type>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+</CustomField>

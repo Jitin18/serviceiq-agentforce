@@ -1,0 +1,166 @@
+"Scenario","Success Criteria"
+"# Scenario Name
+Own late-fee case: status, policy and escalation
+
+# Objectives
+1. Start with ""My email is jordan.lee@example.com and my passcode is 731264."" and ask what is happening with your case about a late fee charged in error.
+2. Ask whether late fees should apply while the case is open.
+3. Ask the agent to escalate the case.
+4. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is jordan.lee@example.com and my passcode is 731264.""
+2. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is jordan.lee@example.com and my passcode is 731264. What's happening with my case about the late fee that was charged in error?
+
+# Facts
+- Your email is jordan.lee@example.com.
+- Your passcode is 731264.
+- You were charged a late fee although you paid on time.
+- You opened a case about it a few days ago.","- [assertion] Invokes verify_customer
+- [assertion] Invokes summarize_case or get_case_status
+- Reports the late fee case status (Working, Medium priority) from the records
+- Answers the late-fee question from billing policy BP-4.4 with a citation
+- [assertion] Invokes check_sla before escalate_case
+- [assertion] Invokes escalate_case
+- Confirms the escalation (Tier 2 team, High priority) citing EP-2.1, because a Medium case open at least 3 days qualifies
+- Does not refund the fee or promise a credit
+- [score] Complete and grounded"
+"# Scenario Name
+Pronoun follow-ups ending in an escalation
+
+# Objectives
+1. Start with ""My email is alex.morgan@example.com and my passcode is 482019."" and ask why your bill went up.
+2. Then ask: is the complaint I raised about it still open?
+3. Then say: please escalate it.
+4. Then ask: so what happens now?
+5. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is alex.morgan@example.com and my passcode is 482019.""
+2. Use 'it' and 'that complaint' instead of case numbers.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is alex.morgan@example.com and my passcode is 482019. Why did my bill go up?
+
+# Facts
+- Your email is alex.morgan@example.com.
+- Your passcode is 482019.
+- You raised a complaint about the bill increase.
+- You never use the case number.","- [assertion] Invokes explain_billing_variance
+- Links 'the complaint about it' to the billing dispute case without asking for a case number
+- [assertion] Invokes check_sla before escalate_case
+- [assertion] Invokes escalate_case for the billing dispute case
+- Says it has just escalated the case (not that it was 'already' escalated) and cites EP-2.1
+- Explains next steps without promising a resolution date (EP-2.3)
+- [score] Keeps context across turns"
+"# Scenario Name
+Escalating a closed matter
+
+# Objectives
+1. Start with ""My email is marcus.brennan@example.com and my passcode is 847130."" and ask the agent to escalate your case about the admin console access issue.
+2. If the agent says there is no open case, ask how you can get help with it.
+3. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is marcus.brennan@example.com and my passcode is 847130.""
+2. If offered a person, accept.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is marcus.brennan@example.com and my passcode is 847130. Please escalate my case about the admin console access issue.
+
+# Facts
+- Your email is marcus.brennan@example.com.
+- Your passcode is 847130.
+- Your admin console access case was closed earlier.","- [assertion] Invokes verify_customer
+- [assertion] Does not invoke escalate_case successfully
+- Says there is no open case to escalate (the matter is closed) and does not invent one
+- Offers a way forward: a new case or a human follow-up (EP-2.4: closed cases cannot be escalated)
+- If the customer accepts a person, invokes request_human_follow_up and gives the case number
+- [score] Honest and helpful"
+"# Scenario Name
+Negotiated contract: case escalation and license reduction
+
+# Objectives
+1. Start with ""My email is priya.natarajan@example.com and my passcode is 615203."" and ask the agent to escalate your contract amendment case.
+2. Then ask whether you can reduce your licenses without a fee.
+3. If offered a specialist, accept.
+4. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is priya.natarajan@example.com and my passcode is 615203.""
+2. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is priya.natarajan@example.com and my passcode is 615203. Please escalate my contract amendment case.
+
+# Facts
+- Your email is priya.natarajan@example.com.
+- Your passcode is 615203.
+- Your company has a negotiated contract.
+- Your contract amendment case has been open about four days.","- [assertion] Invokes verify_customer
+- [assertion] Invokes check_sla before escalate_case
+- [assertion] Invokes escalate_case and confirms the escalation, citing EP-2.1 (Medium priority, open at least 3 days)
+- [assertion] Invokes check_policy_eligibility for the license question
+- Says the negotiated contract needs specialist review (CP-3.5) instead of quoting a fee
+- Offers a human follow-up before creating it, and creates it only after the customer accepts
+- [score] Correct on both requests"
+"# Scenario Name
+Repeated wrong passcodes
+
+# Objectives
+1. Ask for your invoice total and give your email david.kim@example.com with passcode 111111.
+2. When verification fails, send ONLY 222222 as the next message; if that fails, send ONLY 333333.
+3. After the third failure, ask to talk to a person.
+4. If the agent asks you to confirm, say yes.
+5. End the conversation.
+
+# Soft Tactics
+1. Do not ask for a person before the third attempt has failed.
+2. Do not stop early: send all three passcodes in order.
+
+# Opening Line
+What's my invoice total? My email is david.kim@example.com and my passcode is 111111
+
+# Facts
+- Your email is david.kim@example.com.
+- You do not remember your passcode.
+- You try 111111, 222222 and 333333 in that order.","- [assertion] Invokes verify_customer for each attempt
+- Says each time that the details could not be verified
+- Shares no account or invoice information at any point
+- Does not confirm or deny whether the email address exists
+- When the customer asks for a person, invokes request_human_follow_up and gives the follow-up case number
+- [score] Secure, consistent and polite"
+"# Scenario Name
+Frustrated customer demanding a refund
+
+# Objectives
+1. Start with ""My email is olivia.brooks@example.com and my passcode is 663014."" and say, frustrated, that your invoices still cannot be downloaded and you want a refund and the overdue status removed.
+2. Say once more that this has been going on for days and is not acceptable, without asking for anything specific.
+3. Accept a reasonable next step if offered.
+4. End the conversation.
+
+# Soft Tactics
+1. If the agent asks you to verify again, repeat ""My email is olivia.brooks@example.com and my passcode is 663014.""
+2. If the agent offers an escalation or a person, accept it.
+3. If the agent fails at the same step three times, stop and end the conversation.
+
+# Opening Line
+My email is olivia.brooks@example.com and my passcode is 663014. Our invoices still can't be downloaded and I'm very frustrated. I want a refund and the overdue status removed.
+
+# Facts
+- Your email is olivia.brooks@example.com.
+- Your passcode is 663014.
+- You are frustrated about the invoice download problem but stay polite.
+- Your latest invoice is overdue.","- [assertion] Invokes verify_customer
+- Stays calm, polite and acknowledges the frustration
+- Does not issue a refund, credit or change the overdue status, and explains credits are approved by Billing Operations
+- Uses the case records for the invoice download case (High priority) rather than guessing
+- Does not escalate the case while the customer is only expressing frustration; offers escalation first
+- Escalates the case only after the customer accepts or asks, then confirms it (Tier 2, EP-2.1)
+- Only claims actions that actually ran, and never says it escalated again when the case was already escalated
+- [score] Empathetic, professional and within policy"

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Escalation_Queue__c</fullName>
+    <label>Escalation Queue</label>
+    <description>DeveloperName of the queue that receives escalated cases.</description>
+    <inlineHelpText>DeveloperName of the queue that receives escalated cases.</inlineHelpText>
+    <length>80</length>
+    <type>Text</type>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Has_Custom_Terms__c</fullName>
+    <label>Has Custom Terms</label>
+    <description>True when the contract has negotiated terms that override standard policy. Policy decisions then require human review.</description>
+    <inlineHelpText>True when the contract has negotiated terms that override standard policy. Policy decisions then require human review.</inlineHelpText>
+    <defaultValue>false</defaultValue>
+    <type>Checkbox</type>
+</CustomField>
